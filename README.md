@@ -8,7 +8,7 @@ Figures from a poster for the COMET Student Meeting, Edinburgh, 11th to 12th of 
 
 ## Main results
 
-- Within 25 km of the epicentre, replacing the waveform-modelled depth with a Global CMT or ISC-EHB depth changes peak ground acceleration (PGA) by a median of 26% or 14%.
+- Within 25 km of the epicentre, replacing the waveform-modelled depth with a Global CMT or ISC-EHB depth changes peak ground acceleration (PGA) by a median of 27% or 20%.
 - At 100 to 200 km, the median change is below 1% for both catalogues.
 - For the 2020 Elazığ earthquake, moving the source from 10 to 12 km depth lowers the predicted loss ratio from 31% to 14% at a receiver 5.5 km from the epicentre.
 
@@ -26,9 +26,9 @@ The comparison uses 90 earthquakes with a depth in all three catalogues: gWFM (w
 
 ## 3. The effect is large nearby and fades with distance
 
-![Bar chart of the median change in PGA by distance. Global CMT: 26, 7, 2 and below 1%. ISC-EHB: 14, 5, 1 and below 1%.](figures/3_pga_change.png)
+![Bar chart of the median change in PGA by distance. Global CMT: 27, 7, 2 and below 1%. ISC-EHB: 20, 6, 2 and below 1%.](figures/3_pga_change.png)
 
-Median absolute change in PGA relative to the gWFM depth. The 0 to 25 km group contains 28 earthquake–receiver pairs.
+Median absolute change in PGA relative to the gWFM depth. The 0 to 25 km group contains 27 earthquake–receiver pairs.
 
 ## 4. A small change can matter: Elazığ, 24th of January 2020
 
