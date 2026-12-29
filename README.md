@@ -12,31 +12,31 @@ Figures from a poster for the COMET Student Meeting, Edinburgh, 11th to 12th of 
 - At 100 to 200 km, the median change is below 1% for both catalogues.
 - For the 2020 Elazığ earthquake, moving the source from 10 to 12 km depth lowers the predicted loss ratio from 31% to 14% at a receiver 5.5 km from the epicentre.
 
-## 1. Deeper means weaker shaking
+## 1. Why depth matters
 
 ![Section through the ground with a shallow and a deep source below one epicentre. The path from the deep source to the receiver is longer.](figures/1_geometry.png)
 
-Depth sets the distance from the source to the receiver. A longer path gives weaker predicted shaking.
+Earthquake catalogues often give different depths for the same earthquake. Depth sets the distance from the source to the receiver. A longer path gives weaker predicted shaking.
 
-## 2. Catalogues disagree on depth
+## 2. Methods: same model, different depths
 
 ![Map of Türkiye with 311 receivers on a regular grid and 90 earthquakes.](figures/2_map.png)
 
-The comparison uses 90 earthquakes with a depth in all three catalogues: gWFM (waveform-modelled), Global CMT and ISC-EHB. Only the depth changes between calculations.
+PGA and building loss are calculated at 311 receivers on a 50 km grid for each of 90 earthquakes with a depth in all three catalogues. Each calculation is run with the gWFM (waveform-modelled) depth, then repeated with the Global CMT or ISC-EHB depth, and the results are compared. Only the depth changes between calculations.
 
-## 3. The effect is large nearby and fades with distance
+## 3. The biggest differences are close to the epicentre
 
 ![Bar chart of the median change in PGA by distance. Global CMT: 27, 7, 2 and below 1%. ISC-EHB: 20, 6, 2 and below 1%.](figures/3_pga_change.png)
 
 Median absolute change in PGA relative to the gWFM depth. The 0 to 25 km group contains 27 earthquake–receiver pairs.
 
-## 4. A small change can matter: Elazığ, 24th of January 2020
+## 4. A 2 km difference in depth: Elazığ, 24th of January 2020
 
 ![Map of receivers around the Elazığ epicentre, coloured by the fall in loss ratio. The largest falls are within 10 km.](figures/4_elazig.png)
 
-Fall in loss ratio when the source moves from 10 km (USGS) to 12 km (Global CMT) depth. The loss ratio is structural repair cost as a share of replacement cost, for a one-storey unreinforced brick house.
+Fall in loss ratio when the source moves from 10 km (USGS) to 12 km (Global CMT) depth. The loss ratio is structural repair cost as a share of replacement cost, for a one-storey unreinforced brick house. This earthquake is separate from the 90 above and uses a 10 km grid.
 
-## Method
+## Model details
 
 PGA is the median from the Akkar, Sandıkkaya and Bommer (2014) hypocentral-distance model in OpenQuake, with mapped Vs30 (mean shear-wave velocity of the top 30 m) at each receiver. PGA is converted to a loss ratio with one curve from the GEM vulnerability model. gWFM and Global CMT report centroid depths and ISC-EHB reports hypocentre depths. The calculation treats each earthquake as a point source.
 
