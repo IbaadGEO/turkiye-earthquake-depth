@@ -14,15 +14,19 @@ Figures from a poster for the COMET Student Meeting, Edinburgh, 11th to 12th of 
 
 ## 1. Why depth matters
 
-![Section through the ground with a shallow and a deep source below one epicentre. The path from the deep source to the receiver is longer.](figures/1_geometry.png)
+<img src="figures/1_geometry.png" width="480" alt="Section through the ground with a shallow and a deep source below one epicentre. The path from the deep source to the receiver is longer.">
 
-Earthquake catalogues often give different depths for the same earthquake. Depth sets the distance from the source to the receiver. A longer path gives weaker predicted shaking.
+Shallow earthquakes shake the ground more than deep ones nearby, because the waves travel a shorter distance. If an earthquake is shallower than its catalogue depth, the predicted shaking is too weak.
+
+<img src="figures/1b_depth_differences.png" width="480" alt="Difference in depth from gWFM for 90 earthquakes. Global CMT is deeper for 68 of 90 and ISC-EHB for 64 of 90.">
+
+Catalogues often disagree on depth. Each dot is one of the 90 earthquakes. The median absolute difference from gWFM is 7 km for both Global CMT and ISC-EHB, and 27 of the 90 differ by more than 10 km in each.
 
 ## 2. Methods: same model, different depths
 
 ![Map of Türkiye with 311 receivers on a regular grid and 90 earthquakes.](figures/2_map.png)
 
-PGA and building loss are calculated at 311 receivers on a 50 km grid for each of 90 earthquakes with a depth in all three catalogues. Each calculation is run with the gWFM (waveform-modelled) depth, then repeated with the Global CMT or ISC-EHB depth, and the results are compared. Only the depth changes between calculations.
+PGA is calculated with the Akkar et al. (2014) equation at 311 receivers on a 50 km grid, for each of 90 earthquakes with a depth in all three catalogues. PGA is then converted to building loss, the repair cost as a percentage of replacement cost. Each calculation is run with the gWFM (waveform-modelled) depth, then repeated with the Global CMT or ISC-EHB depth, and the results are compared. Only the depth changes between calculations.
 
 ## 3. The biggest differences are close to the epicentre
 
